@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s --max-time 15 \"https://services.cancerimagingarchive.net/services/v3/getCollection\")"
+    ]
+  }
+}

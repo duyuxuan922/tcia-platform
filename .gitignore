@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+backend/.venv/
+.venv/
+venv/
+env/
+*.log
+
+# Node / Vue
+frontend/node_modules/
+node_modules/
+frontend/dist/
+dist/
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+
+# Cache
+.cache/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Large / temporary files
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+*.nii
+*.nii.gz
+*.dcm
+*.mp4
+*.avi
+*.mov
+
+# Optional outputs
+outputs/
+backend/outputs/
+frontend/dist/

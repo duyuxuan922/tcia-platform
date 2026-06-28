@@ -1,0 +1,63 @@
+/* =============================================
+   tokens.css — Design Tokens (CSS Custom Properties)
+   TCIA Lung CT Platform
+   ============================================= */
+
+:root {
+  /* Deep Medical Blue (TCIA-inspired) */
+  --primary: #0f62fe;
+  --primary-light: #2b7dfe;
+  --primary-dark: #0043c0;
+  --primary-subtle: rgba(15, 98, 254, 0.08);
+  --primary-glow: rgba(15, 98, 254, 0.15);
+
+  /* Accents */
+  --accent: #00b4d8;
+  --accent-soft: rgba(0, 180, 216, 0.10);
+  --purple: #7c3aed;
+  --purple-soft: rgba(124, 58, 237, 0.08);
+  --cyan: #0096c7;
+  --cyan-soft: rgba(0, 150, 199, 0.08);
+  --amber: #f59e0b;
+  --emerald: #10b981;
+
+  /* Text */
+  --text-primary: #0b1424;
+  --text-secondary: #334155;
+  --text-tertiary: #64748b;
+
+  /* Surfaces */
+  --surface: rgba(255, 255, 255, 0.78);
+  --surface-hover: rgba(255, 255, 255, 0.94);
+  --glass-border: rgba(255, 255, 255, 0.55);
+  --glass-border-hover: rgba(255, 255, 255, 0.85);
+  --glass-shadow: 0 4px 24px rgba(0, 20, 50, 0.10);
+  --glass-shadow-hover: 0 12px 40px rgba(0, 20, 50, 0.18);
+
+  /* TCIA Blue depths */
+  --tcia-deep: #0a1628;
+  --tcia-mid: #0f1f3a;
+  --tcia-light: #142d4a;
+  --tcia-accent: #0f62fe;
+  --tcia-glow: #4ea7ff;
+
+  /* Hero gradient */
+  --hero-gradient: linear-gradient(135deg, #0a1628 0%, #0f2a5c 40%, #0f62fe 80%, #2b7dfe 100%);
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-xxl: 28px;
+
+  /* Typography */
+  --font-display: 'Space Grotesk', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', 'SF Mono', 'Cascadia Code', 'Consolas', monospace;
+
+  /* Transitions */
+  --transition-fast: 0.20s ease;
+  --transition-normal: 0.30s ease;
+  --transition-slow: 0.50s ease;
+}

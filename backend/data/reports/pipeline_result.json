@@ -1,0 +1,25 @@
+{
+  "project_name": "TCIA肺CT影像数据采集与可视化分析平台",
+  "crawl_time": "2026-06-26T18:46:08Z",
+  "used_fallback": true,
+  "summary": {
+    "total_collections": 21,
+    "ct_collections": 19,
+    "lung_related_collections": 15,
+    "total_patients": 71906,
+    "mean_patients": 3424.1,
+    "median_patients": 201.0,
+    "std_patients": 13857.11
+  },
+  "raw_json": "D:\\project\\python web\\backend\\data\\raw\\tcia_collections_raw.json",
+  "clean_csv": "D:\\project\\python web\\backend\\data\\processed\\tcia_collections_clean.csv",
+  "analysis_json": "D:\\project\\python web\\backend\\data\\reports\\analysis_result.json",
+  "text_report": "D:\\project\\python web\\backend\\data\\reports\\analysis_report.txt",
+  "figures": [
+    "D:\\project\\python web\\backend\\data\\figures\\top10_patient_count.png",
+    "D:\\project\\python web\\backend\\data\\figures\\modality_distribution.png",
+    "D:\\project\\python web\\backend\\data\\figures\\body_part_distribution.png",
+    "D:\\project\\python web\\backend\\data\\figures\\scale_distribution.png",
+    "D:\\project\\python web\\backend\\data\\figures\\lung_related_collections.png"
+  ]
+}

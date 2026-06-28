@@ -1,0 +1,20 @@
+/* =============================================
+   coursework-theme.css — Aggregate Import
+   TCIA Lung CT Platform — Theme & Components
+   =============================================
+
+   This file now aggregates the split CSS modules.
+   Each section has been extracted to its own file
+   under assets/styles/ for maintainability.
+
+   Sections:
+     tokens.css      — Design tokens (CSS custom properties)
+     base.css        — Body background, CT crosshair, floating spots
+     components.css  — Glass cards, buttons, animations, utilities
+     themes.css      — Theme variants (Tech Blue / Medical / Dark)
+   ============================================= */
+
+@import './tokens.css';
+@import './base.css';
+@import './components.css';
+@import './themes.css';

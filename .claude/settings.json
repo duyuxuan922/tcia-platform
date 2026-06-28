@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(timeout 5 bash -c 'python -m uvicorn backend.app.main:app --host 127.0.0.1 --port 8000')",
+      "Bash(xargs kill)",
+      "Bash(bash -c 'source .venv/Scripts/activate && timeout 4 python -m uvicorn app.main:app --host 127.0.0.1 --port 8000')"
+    ]
+  }
+}

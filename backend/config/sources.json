@@ -1,0 +1,20 @@
+{
+  "project_name": "TCIA肺CT影像数据采集与可视化分析平台",
+  "description": "配置 TCIA REST API 数据源。优先使用实时 API，网络不可达时使用预置回退数据。",
+  "tcia_api": {
+    "base_url": "https://services.cancerimagingarchive.net/services/v3",
+    "timeout_seconds": 30,
+    "endpoints": {
+      "collections": "/getCollection",
+      "series": "/getSeries",
+      "patient": "/getPatient",
+      "modality": "/getModality",
+      "body_part": "/getBodyPart"
+    }
+  },
+  "fallback": {
+    "enabled": true,
+    "description": "当 TCIA API 不可达时使用内置的真实 Collection 元数据作为回退",
+    "note": "回退数据基于 TCIA 官方公开信息预置，包含真实 Collection 名称、病例数、模态等字段"
+  }
+}

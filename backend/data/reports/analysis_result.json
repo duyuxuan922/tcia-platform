@@ -1,0 +1,696 @@
+{
+  "total_collections": 21,
+  "ct_collections": 19,
+  "ct_collections_pct": 90.48,
+  "lung_related_collections": 15,
+  "lung_related_pct": 71.43,
+  "total_patients": 71906,
+  "patient_count_mean": 3424.1,
+  "patient_count_median": 201.0,
+  "patient_count_std": 13857.11,
+  "patient_count_min": 32,
+  "patient_count_max": 65379,
+  "top10_collections": [
+    {
+      "collection_name": "MIMIC-CXR",
+      "modality": "X-ray",
+      "body_part": "Chest",
+      "patient_count": 65379,
+      "series_count": 65379,
+      "image_count": 377110
+    },
+    {
+      "collection_name": "BraTS",
+      "modality": "MRI",
+      "body_part": "Brain",
+      "patient_count": 1251,
+      "series_count": 3753,
+      "image_count": 186300
+    },
+    {
+      "collection_name": "LIDC-IDRI",
+      "modality": "CT",
+      "body_part": "Lung",
+      "patient_count": 1018,
+      "series_count": 1308,
+      "image_count": 244527
+    },
+    {
+      "collection_name": "COVID-19-NY-SBU",
+      "modality": "CT",
+      "body_part": "Chest",
+      "patient_count": 750,
+      "series_count": 3000,
+      "image_count": 145000
+    },
+    {
+      "collection_name": "Chest-Diagnostic-CT",
+      "modality": "CT",
+      "body_part": "Chest",
+      "patient_count": 512,
+      "series_count": 1024,
+      "image_count": 98500
+    },
+    {
+      "collection_name": "NSCLC-Radiomics",
+      "modality": "CT",
+      "body_part": "Lung",
+      "patient_count": 422,
+      "series_count": 844,
+      "image_count": 52132
+    },
+    {
+      "collection_name": "MIDRC-RICORD-1C",
+      "modality": "CT",
+      "body_part": "Chest",
+      "patient_count": 365,
+      "series_count": 730,
+      "image_count": 45200
+    },
+    {
+      "collection_name": "Lung-PET-CT-Dx",
+      "modality": "CT/PET",
+      "body_part": "Lung",
+      "patient_count": 362,
+      "series_count": 5430,
+      "image_count": 148920
+    },
+    {
+      "collection_name": "KiTS",
+      "modality": "CT",
+      "body_part": "Kidney",
+      "patient_count": 300,
+      "series_count": 600,
+      "image_count": 74544
+    },
+    {
+      "collection_name": "NSCLC-Radiogenomics",
+      "modality": "CT",
+      "body_part": "Lung",
+      "patient_count": 211,
+      "series_count": 422,
+      "image_count": 31456
+    }
+  ],
+  "modality_distribution": [
+    {
+      "modality": "X-ray",
+      "dataset_count": 1,
+      "total_patients": 65379
+    },
+    {
+      "modality": "CT",
+      "dataset_count": 18,
+      "total_patients": 4914
+    },
+    {
+      "modality": "MRI",
+      "dataset_count": 1,
+      "total_patients": 1251
+    },
+    {
+      "modality": "CT/PET",
+      "dataset_count": 1,
+      "total_patients": 362
+    }
+  ],
+  "body_part_distribution": [
+    {
+      "body_part": "Chest",
+      "dataset_count": 4,
+      "total_patients": 67006
+    },
+    {
+      "body_part": "Lung",
+      "dataset_count": 9,
+      "total_patients": 2445
+    },
+    {
+      "body_part": "Brain",
+      "dataset_count": 1,
+      "total_patients": 1251
+    },
+    {
+      "body_part": "Liver",
+      "dataset_count": 2,
+      "total_patients": 306
+    },
+    {
+      "body_part": "Kidney",
+      "dataset_count": 1,
+      "total_patients": 300
+    },
+    {
+      "body_part": "Abdomen",
+      "dataset_count": 1,
+      "total_patients": 200
+    },
+    {
+      "body_part": "Chest/Neck",
+      "dataset_count": 1,
+      "total_patients": 176
+    },
+    {
+      "body_part": "Abdomen/Chest",
+      "dataset_count": 1,
+      "total_patients": 140
+    },
+    {
+      "body_part": "Pancreas",
+      "dataset_count": 1,
+      "total_patients": 82
+    }
+  ],
+  "scale_distribution": [
+    {
+      "scale_level": "very_large",
+      "dataset_count": 1,
+      "total_patients": 65379
+    },
+    {
+      "scale_level": "large",
+      "dataset_count": 4,
+      "total_patients": 3531
+    },
+    {
+      "scale_level": "medium",
+      "dataset_count": 13,
+      "total_patients": 2882
+    },
+    {
+      "scale_level": "small",
+      "dataset_count": 3,
+      "total_patients": 114
+    }
+  ],
+  "lung_ct_recommendations": [
+    {
+      "collection_name": "LIDC-IDRI",
+      "modality": "CT",
+      "body_part": "Lung",
+      "patient_count": 1018,
+      "series_count": 1308,
+      "image_count": 244527,
+      "DOI": "10.7937/K9/TCIA.2015.LO9QL9SX"
+    },
+    {
+      "collection_name": "COVID-19-NY-SBU",
+      "modality": "CT",
+      "body_part": "Chest",
+      "patient_count": 750,
+      "series_count": 3000,
+      "image_count": 145000,
+      "DOI": "10.7937/TCIA.2020.7H8M5T6V"
+    },
+    {
+      "collection_name": "Chest-Diagnostic-CT",
+      "modality": "CT",
+      "body_part": "Chest",
+      "patient_count": 512,
+      "series_count": 1024,
+      "image_count": 98500,
+      "DOI": "10.7937/K9/TCIA.2015.SK3JSTN5"
+    },
+    {
+      "collection_name": "NSCLC-Radiomics",
+      "modality": "CT",
+      "body_part": "Lung",
+      "patient_count": 422,
+      "series_count": 844,
+      "image_count": 52132,
+      "DOI": "10.7937/K9/TCIA.2015.PF0M9RPJ"
+    },
+    {
+      "collection_name": "MIDRC-RICORD-1C",
+      "modality": "CT",
+      "body_part": "Chest",
+      "patient_count": 365,
+      "series_count": 730,
+      "image_count": 45200,
+      "DOI": "10.7937/VT3X-2N35"
+    },
+    {
+      "collection_name": "Lung-PET-CT-Dx",
+      "modality": "CT/PET",
+      "body_part": "Lung",
+      "patient_count": 362,
+      "series_count": 5430,
+      "image_count": 148920,
+      "DOI": "10.7937/TCIA.2020.N2CQ0P5"
+    },
+    {
+      "collection_name": "NSCLC-Radiogenomics",
+      "modality": "CT",
+      "body_part": "Lung",
+      "patient_count": 211,
+      "series_count": 422,
+      "image_count": 31456,
+      "DOI": "10.7937/K9/TCIA.2017.7hs46erv"
+    },
+    {
+      "collection_name": "CT-lymph-nodes",
+      "modality": "CT",
+      "body_part": "Chest/Neck",
+      "patient_count": 176,
+      "series_count": 352,
+      "image_count": 32100,
+      "DOI": "10.7937/K9/TCIA.2015.A6VNH7K7"
+    },
+    {
+      "collection_name": "TCGA-LUAD",
+      "modality": "CT",
+      "body_part": "Lung",
+      "patient_count": 161,
+      "series_count": 483,
+      "image_count": 58900,
+      "DOI": "10.7937/K9/TCIA.2016.3F3F3F3F"
+    },
+    {
+      "collection_name": "TCGA-LUSC",
+      "modality": "CT",
+      "body_part": "Lung",
+      "patient_count": 157,
+      "series_count": 471,
+      "image_count": 56200,
+      "DOI": "10.7937/K9/TCIA.2016.3F3F3F3F"
+    },
+    {
+      "collection_name": "CT-ORG",
+      "modality": "CT",
+      "body_part": "Abdomen/Chest",
+      "patient_count": 140,
+      "series_count": 280,
+      "image_count": 38000,
+      "DOI": "10.7937/TCIA.2019.3Z3F3F3F"
+    },
+    {
+      "collection_name": "QIN-LUNG-CT",
+      "modality": "CT",
+      "body_part": "Lung",
+      "patient_count": 47,
+      "series_count": 235,
+      "image_count": 12400,
+      "DOI": "10.7937/K9/TCIA.2015.7S2FNSNH"
+    },
+    {
+      "collection_name": "4D-Lung",
+      "modality": "CT",
+      "body_part": "Lung",
+      "patient_count": 35,
+      "series_count": 700,
+      "image_count": 87500,
+      "DOI": "10.7937/K9/TCIA.2015.1H2J3K4L"
+    },
+    {
+      "collection_name": "RIDER-Lung-CT",
+      "modality": "CT",
+      "body_part": "Lung",
+      "patient_count": 32,
+      "series_count": 154,
+      "image_count": 18210,
+      "DOI": "10.7937/K9/TCIA.2015.U1X8A5NR"
+    }
+  ],
+  "modality_detail": {
+    "CT": [
+      {
+        "collection_name": "LIDC-IDRI",
+        "modality": "CT",
+        "body_part": "Lung",
+        "patient_count": 1018,
+        "series_count": 1308,
+        "image_count": 244527
+      },
+      {
+        "collection_name": "COVID-19-NY-SBU",
+        "modality": "CT",
+        "body_part": "Chest",
+        "patient_count": 750,
+        "series_count": 3000,
+        "image_count": 145000
+      },
+      {
+        "collection_name": "Chest-Diagnostic-CT",
+        "modality": "CT",
+        "body_part": "Chest",
+        "patient_count": 512,
+        "series_count": 1024,
+        "image_count": 98500
+      },
+      {
+        "collection_name": "NSCLC-Radiomics",
+        "modality": "CT",
+        "body_part": "Lung",
+        "patient_count": 422,
+        "series_count": 844,
+        "image_count": 52132
+      },
+      {
+        "collection_name": "MIDRC-RICORD-1C",
+        "modality": "CT",
+        "body_part": "Chest",
+        "patient_count": 365,
+        "series_count": 730,
+        "image_count": 45200
+      },
+      {
+        "collection_name": "KiTS",
+        "modality": "CT",
+        "body_part": "Kidney",
+        "patient_count": 300,
+        "series_count": 600,
+        "image_count": 74544
+      },
+      {
+        "collection_name": "NSCLC-Radiogenomics",
+        "modality": "CT",
+        "body_part": "Lung",
+        "patient_count": 211,
+        "series_count": 422,
+        "image_count": 31456
+      },
+      {
+        "collection_name": "LiTS",
+        "modality": "CT",
+        "body_part": "Liver",
+        "patient_count": 201,
+        "series_count": 402,
+        "image_count": 58638
+      },
+      {
+        "collection_name": "AMOS-CT",
+        "modality": "CT",
+        "body_part": "Abdomen",
+        "patient_count": 200,
+        "series_count": 400,
+        "image_count": 52000
+      },
+      {
+        "collection_name": "CT-lymph-nodes",
+        "modality": "CT",
+        "body_part": "Chest/Neck",
+        "patient_count": 176,
+        "series_count": 352,
+        "image_count": 32100
+      },
+      {
+        "collection_name": "TCGA-LUAD",
+        "modality": "CT",
+        "body_part": "Lung",
+        "patient_count": 161,
+        "series_count": 483,
+        "image_count": 58900
+      },
+      {
+        "collection_name": "TCGA-LUSC",
+        "modality": "CT",
+        "body_part": "Lung",
+        "patient_count": 157,
+        "series_count": 471,
+        "image_count": 56200
+      },
+      {
+        "collection_name": "CT-ORG",
+        "modality": "CT",
+        "body_part": "Abdomen/Chest",
+        "patient_count": 140,
+        "series_count": 280,
+        "image_count": 38000
+      },
+      {
+        "collection_name": "HCC-TACE-Seg",
+        "modality": "CT",
+        "body_part": "Liver",
+        "patient_count": 105,
+        "series_count": 315,
+        "image_count": 42000
+      },
+      {
+        "collection_name": "Pancreas-CT",
+        "modality": "CT",
+        "body_part": "Pancreas",
+        "patient_count": 82,
+        "series_count": 164,
+        "image_count": 19400
+      },
+      {
+        "collection_name": "QIN-LUNG-CT",
+        "modality": "CT",
+        "body_part": "Lung",
+        "patient_count": 47,
+        "series_count": 235,
+        "image_count": 12400
+      },
+      {
+        "collection_name": "4D-Lung",
+        "modality": "CT",
+        "body_part": "Lung",
+        "patient_count": 35,
+        "series_count": 700,
+        "image_count": 87500
+      },
+      {
+        "collection_name": "RIDER-Lung-CT",
+        "modality": "CT",
+        "body_part": "Lung",
+        "patient_count": 32,
+        "series_count": 154,
+        "image_count": 18210
+      }
+    ],
+    "CT/PET": [
+      {
+        "collection_name": "Lung-PET-CT-Dx",
+        "modality": "CT/PET",
+        "body_part": "Lung",
+        "patient_count": 362,
+        "series_count": 5430,
+        "image_count": 148920
+      }
+    ],
+    "MRI": [
+      {
+        "collection_name": "BraTS",
+        "modality": "MRI",
+        "body_part": "Brain",
+        "patient_count": 1251,
+        "series_count": 3753,
+        "image_count": 186300
+      }
+    ],
+    "X-ray": [
+      {
+        "collection_name": "MIMIC-CXR",
+        "modality": "X-ray",
+        "body_part": "Chest",
+        "patient_count": 65379,
+        "series_count": 65379,
+        "image_count": 377110
+      }
+    ]
+  },
+  "body_part_detail": {
+    "Lung": [
+      {
+        "collection_name": "LIDC-IDRI",
+        "modality": "CT",
+        "body_part": "Lung",
+        "patient_count": 1018,
+        "series_count": 1308,
+        "image_count": 244527
+      },
+      {
+        "collection_name": "NSCLC-Radiomics",
+        "modality": "CT",
+        "body_part": "Lung",
+        "patient_count": 422,
+        "series_count": 844,
+        "image_count": 52132
+      },
+      {
+        "collection_name": "Lung-PET-CT-Dx",
+        "modality": "CT/PET",
+        "body_part": "Lung",
+        "patient_count": 362,
+        "series_count": 5430,
+        "image_count": 148920
+      },
+      {
+        "collection_name": "NSCLC-Radiogenomics",
+        "modality": "CT",
+        "body_part": "Lung",
+        "patient_count": 211,
+        "series_count": 422,
+        "image_count": 31456
+      },
+      {
+        "collection_name": "TCGA-LUAD",
+        "modality": "CT",
+        "body_part": "Lung",
+        "patient_count": 161,
+        "series_count": 483,
+        "image_count": 58900
+      },
+      {
+        "collection_name": "TCGA-LUSC",
+        "modality": "CT",
+        "body_part": "Lung",
+        "patient_count": 157,
+        "series_count": 471,
+        "image_count": 56200
+      },
+      {
+        "collection_name": "QIN-LUNG-CT",
+        "modality": "CT",
+        "body_part": "Lung",
+        "patient_count": 47,
+        "series_count": 235,
+        "image_count": 12400
+      },
+      {
+        "collection_name": "4D-Lung",
+        "modality": "CT",
+        "body_part": "Lung",
+        "patient_count": 35,
+        "series_count": 700,
+        "image_count": 87500
+      },
+      {
+        "collection_name": "RIDER-Lung-CT",
+        "modality": "CT",
+        "body_part": "Lung",
+        "patient_count": 32,
+        "series_count": 154,
+        "image_count": 18210
+      }
+    ],
+    "Chest": [
+      {
+        "collection_name": "MIMIC-CXR",
+        "modality": "X-ray",
+        "body_part": "Chest",
+        "patient_count": 65379,
+        "series_count": 65379,
+        "image_count": 377110
+      },
+      {
+        "collection_name": "COVID-19-NY-SBU",
+        "modality": "CT",
+        "body_part": "Chest",
+        "patient_count": 750,
+        "series_count": 3000,
+        "image_count": 145000
+      },
+      {
+        "collection_name": "Chest-Diagnostic-CT",
+        "modality": "CT",
+        "body_part": "Chest",
+        "patient_count": 512,
+        "series_count": 1024,
+        "image_count": 98500
+      },
+      {
+        "collection_name": "MIDRC-RICORD-1C",
+        "modality": "CT",
+        "body_part": "Chest",
+        "patient_count": 365,
+        "series_count": 730,
+        "image_count": 45200
+      }
+    ],
+    "Chest/Neck": [
+      {
+        "collection_name": "CT-lymph-nodes",
+        "modality": "CT",
+        "body_part": "Chest/Neck",
+        "patient_count": 176,
+        "series_count": 352,
+        "image_count": 32100
+      }
+    ],
+    "Liver": [
+      {
+        "collection_name": "LiTS",
+        "modality": "CT",
+        "body_part": "Liver",
+        "patient_count": 201,
+        "series_count": 402,
+        "image_count": 58638
+      },
+      {
+        "collection_name": "HCC-TACE-Seg",
+        "modality": "CT",
+        "body_part": "Liver",
+        "patient_count": 105,
+        "series_count": 315,
+        "image_count": 42000
+      }
+    ],
+    "Kidney": [
+      {
+        "collection_name": "KiTS",
+        "modality": "CT",
+        "body_part": "Kidney",
+        "patient_count": 300,
+        "series_count": 600,
+        "image_count": 74544
+      }
+    ],
+    "Abdomen/Chest": [
+      {
+        "collection_name": "CT-ORG",
+        "modality": "CT",
+        "body_part": "Abdomen/Chest",
+        "patient_count": 140,
+        "series_count": 280,
+        "image_count": 38000
+      }
+    ],
+    "Pancreas": [
+      {
+        "collection_name": "Pancreas-CT",
+        "modality": "CT",
+        "body_part": "Pancreas",
+        "patient_count": 82,
+        "series_count": 164,
+        "image_count": 19400
+      }
+    ],
+    "Abdomen": [
+      {
+        "collection_name": "AMOS-CT",
+        "modality": "CT",
+        "body_part": "Abdomen",
+        "patient_count": 200,
+        "series_count": 400,
+        "image_count": 52000
+      }
+    ],
+    "Brain": [
+      {
+        "collection_name": "BraTS",
+        "modality": "MRI",
+        "body_part": "Brain",
+        "patient_count": 1251,
+        "series_count": 3753,
+        "image_count": 186300
+      }
+    ]
+  },
+  "column_names": [
+    "collection_name",
+    "description",
+    "modality",
+    "body_part",
+    "patient_count",
+    "series_count",
+    "image_count",
+    "DOI",
+    "source",
+    "crawl_time",
+    "is_ct",
+    "is_lung_related",
+    "body_part_category",
+    "scale_level"
+  ]
+}

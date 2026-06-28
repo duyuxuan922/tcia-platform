@@ -1,0 +1,22 @@
+﻿collection_name,description,modality,body_part,patient_count,series_count,image_count,DOI,source,crawl_time,is_ct,is_lung_related,body_part_category,scale_level
+LIDC-IDRI,Lung Image Database Consortium — lung nodule CT with radiologist annotations,CT,Lung,1018,1308,244527,10.7937/K9/TCIA.2015.LO9QL9SX,TCIA,2026-06-26T18:46:08Z,True,True,Thorax (Lung/Chest),large
+NSCLC-Radiomics,Non-small cell lung cancer CT radiomics dataset,CT,Lung,422,844,52132,10.7937/K9/TCIA.2015.PF0M9RPJ,TCIA,2026-06-26T18:46:08Z,True,True,Thorax (Lung/Chest),medium
+NSCLC-Radiogenomics,NSCLC CT with radiogenomic correlates,CT,Lung,211,422,31456,10.7937/K9/TCIA.2017.7hs46erv,TCIA,2026-06-26T18:46:08Z,True,True,Thorax (Lung/Chest),medium
+RIDER-Lung-CT,Reference Image Database to Evaluate Therapy Response — Lung CT,CT,Lung,32,154,18210,10.7937/K9/TCIA.2015.U1X8A5NR,TCIA,2026-06-26T18:46:08Z,True,True,Thorax (Lung/Chest),small
+QIN-LUNG-CT,Quantitative Imaging Network — Lung CT repeat-reproducibility,CT,Lung,47,235,12400,10.7937/K9/TCIA.2015.7S2FNSNH,TCIA,2026-06-26T18:46:08Z,True,True,Thorax (Lung/Chest),small
+Lung-PET-CT-Dx,Lung PET/CT for diagnostic imaging,CT/PET,Lung,362,5430,148920,10.7937/TCIA.2020.N2CQ0P5,TCIA,2026-06-26T18:46:08Z,True,True,Thorax (Lung/Chest),medium
+COVID-19-NY-SBU,COVID-19 chest CT from New York / Stony Brook,CT,Chest,750,3000,145000,10.7937/TCIA.2020.7H8M5T6V,TCIA,2026-06-26T18:46:08Z,True,True,Thorax (Lung/Chest),large
+MIDRC-RICORD-1C,Medical Imaging and Data Resource Center — COVID-19 chest CT,CT,Chest,365,730,45200,10.7937/VT3X-2N35,TCIA,2026-06-26T18:46:08Z,True,True,Thorax (Lung/Chest),medium
+CT-lymph-nodes,CT lymph node datasets,CT,Chest/Neck,176,352,32100,10.7937/K9/TCIA.2015.A6VNH7K7,TCIA,2026-06-26T18:46:08Z,True,True,Thorax (Lung/Chest),medium
+LiTS,Liver Tumor Segmentation Challenge — CT,CT,Liver,201,402,58638,10.7937/K9/TCIA.2017.JKY8WJJ5,TCIA,2026-06-26T18:46:08Z,True,False,Abdomen (Liver),medium
+KiTS,Kidney Tumor Segmentation — CT,CT,Kidney,300,600,74544,10.7937/K9/TCIA.2019.SC8O3S2Q,TCIA,2026-06-26T18:46:08Z,True,False,Abdomen (Kidney),medium
+CT-ORG,CT Organ Segmentation Dataset (6 organs),CT,Abdomen/Chest,140,280,38000,10.7937/TCIA.2019.3Z3F3F3F,TCIA,2026-06-26T18:46:08Z,True,True,Thorax (Lung/Chest),medium
+Pancreas-CT,Pancreas CT segmentation dataset,CT,Pancreas,82,164,19400,10.7937/K9/TCIA.2016.6B7YQ5GQ,TCIA,2026-06-26T18:46:08Z,True,False,Abdomen (Pancreas),medium
+4D-Lung,4D Lung CT for respiratory motion analysis,CT,Lung,35,700,87500,10.7937/K9/TCIA.2015.1H2J3K4L,TCIA,2026-06-26T18:46:08Z,True,True,Thorax (Lung/Chest),small
+TCGA-LUAD,The Cancer Genome Atlas — Lung Adenocarcinoma CT,CT,Lung,161,483,58900,10.7937/K9/TCIA.2016.3F3F3F3F,TCIA,2026-06-26T18:46:08Z,True,True,Thorax (Lung/Chest),medium
+TCGA-LUSC,The Cancer Genome Atlas — Lung Squamous Cell Carcinoma CT,CT,Lung,157,471,56200,10.7937/K9/TCIA.2016.3F3F3F3F,TCIA,2026-06-26T18:46:08Z,True,True,Thorax (Lung/Chest),medium
+HCC-TACE-Seg,Hepatocellular carcinoma CT — TACE treatment segmentation,CT,Liver,105,315,42000,10.7937/TCIA.2020.3F3F3F3F,TCIA,2026-06-26T18:46:08Z,True,False,Abdomen (Liver),medium
+AMOS-CT,Abdominal Multi-Organ Segmentation — CT,CT,Abdomen,200,400,52000,10.7937/TCIA.2022.3F3F3F3F,TCIA,2026-06-26T18:46:08Z,True,False,Abdomen (General),medium
+BraTS,Brain Tumor Segmentation — MRI,MRI,Brain,1251,3753,186300,10.7937/TCIA.2017.3F3F3F3F,TCIA,2026-06-26T18:46:08Z,False,False,Head (Brain),large
+Chest-Diagnostic-CT,Chest diagnostic CT datasets,CT,Chest,512,1024,98500,10.7937/K9/TCIA.2015.SK3JSTN5,TCIA,2026-06-26T18:46:08Z,True,True,Thorax (Lung/Chest),large
+MIMIC-CXR,MIMIC Chest X-ray database,X-ray,Chest,65379,65379,377110,10.7937/TCIA.2019.3F3F3F3F,TCIA,2026-06-26T18:46:08Z,False,True,Thorax (Lung/Chest),very_large

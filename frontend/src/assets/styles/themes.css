@@ -1,0 +1,235 @@
+/* ================================================
+   themes.css — Theme Variants
+   ㊀ 科技蓝 (Tech Blue)  ㊁ 医疗青 (Medical Teal)  ㊂ 深色模式 (Dark Mode)
+   ================================================ */
+
+/* ------------------------------------------------------------------ */
+/*  18a. 科技蓝 (Tech Blue) — default, matches :root above            */
+/* ------------------------------------------------------------------ */
+.theme-blue {
+  --primary: #0f62fe;
+  --primary-light: #2b7dfe;
+  --primary-dark: #0043c0;
+  --primary-subtle: rgba(15, 98, 254, 0.08);
+  --primary-glow: rgba(15, 98, 254, 0.15);
+  --accent: #00b4d8;
+  --accent-soft: rgba(0, 180, 216, 0.10);
+  --tcia-accent: #0f62fe;
+  --tcia-glow: #4ea7ff;
+  --text-primary: #0b1424;
+  --text-secondary: #334155;
+  --text-tertiary: #64748b;
+  --surface: rgba(255, 255, 255, 0.78);
+  --surface-hover: rgba(255, 255, 255, 0.94);
+  --glass-border: rgba(255, 255, 255, 0.55);
+  --glass-border-hover: rgba(255, 255, 255, 0.85);
+  --glass-shadow: 0 4px 24px rgba(0, 20, 50, 0.10);
+  --glass-shadow-hover: 0 12px 40px rgba(0, 20, 50, 0.18);
+  --hero-gradient: linear-gradient(135deg, #0a1628 0%, #0f2a5c 40%, #0f62fe 80%, #2b7dfe 100%);
+}
+
+/* ------------------------------------------------------------------ */
+/*  18b. 医疗青 (Medical Teal / Cyan)                                  */
+/* ------------------------------------------------------------------ */
+.theme-medical {
+  --primary: #0d9488;
+  --primary-light: #14b8a6;
+  --primary-dark: #0f766e;
+  --primary-subtle: rgba(13, 148, 136, 0.10);
+  --primary-glow: rgba(13, 148, 136, 0.18);
+  --accent: #2dd4bf;
+  --accent-soft: rgba(45, 212, 191, 0.10);
+  --tcia-accent: #0d9488;
+  --tcia-glow: #2dd4bf;
+  --text-primary: #0b1424;
+  --text-secondary: #334155;
+  --text-tertiary: #64748b;
+  --surface: rgba(255, 255, 255, 0.78);
+  --surface-hover: rgba(255, 255, 255, 0.94);
+  --glass-border: rgba(45, 212, 191, 0.20);
+  --glass-border-hover: rgba(45, 212, 191, 0.35);
+  --glass-shadow: 0 4px 24px rgba(0, 50, 40, 0.10);
+  --glass-shadow-hover: 0 12px 40px rgba(0, 50, 40, 0.18);
+  --hero-gradient: linear-gradient(135deg, #061a14 0%, #0a2820 40%, #0d9488 75%, #14b8a6 100%);
+}
+
+.theme-medical body {
+  background:
+    radial-gradient(circle at 20% 30%, rgba(13, 148, 136, 0.05) 0%, transparent 50%),
+    radial-gradient(circle at 80% 70%, rgba(45, 212, 191, 0.04) 0%, transparent 50%),
+    radial-gradient(circle at 50% 50%, rgba(20, 184, 166, 0.03) 0%, transparent 60%),
+    linear-gradient(160deg, #061a14 0%, #0a2820 30%, #0d3a2e 60%, #061a14 100%);
+}
+
+.theme-medical body::before {
+  background-image:
+    repeating-linear-gradient(90deg, transparent, transparent calc(50% - 0.5px),
+      rgba(45, 212, 191, 0.03) calc(50% - 0.5px), rgba(45, 212, 191, 0.03) calc(50% + 0.5px),
+      transparent calc(50% + 0.5px), transparent 100%),
+    repeating-linear-gradient(0deg, transparent, transparent calc(50% - 0.5px),
+      rgba(45, 212, 191, 0.03) calc(50% - 0.5px), rgba(45, 212, 191, 0.03) calc(50% + 0.5px),
+      transparent calc(50% + 0.5px), transparent 100%),
+    linear-gradient(rgba(45, 212, 191, 0.02) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(45, 212, 191, 0.02) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 48px 48px, 48px 48px;
+}
+
+.theme-medical body::after {
+  background:
+    radial-gradient(ellipse 600px 600px at 15% 20%, rgba(13, 148, 136, 0.08) 0%, transparent 70%),
+    radial-gradient(ellipse 500px 500px at 85% 80%, rgba(45, 212, 191, 0.06) 0%, transparent 70%),
+    radial-gradient(ellipse 400px 400px at 50% 50%, rgba(20, 184, 166, 0.04) 0%, transparent 70%);
+}
+
+.theme-medical .spot-1 { background: radial-gradient(circle, rgba(13, 148, 136, 0.08), transparent 70%); }
+.theme-medical .spot-2 { background: radial-gradient(circle, rgba(45, 212, 191, 0.06), transparent 70%); }
+.theme-medical .spot-3 { background: radial-gradient(circle, rgba(20, 184, 166, 0.06), transparent 70%); }
+.theme-medical .spot-4 { background: radial-gradient(circle, rgba(13, 148, 136, 0.04), transparent 70%); }
+
+.theme-medical .chart-type-pill.active {
+  background: rgba(13, 148, 136, 0.15) !important;
+  border-color: rgba(13, 148, 136, 0.30) !important;
+  color: #14b8a6 !important;
+  box-shadow: 0 0 12px rgba(13, 148, 136, 0.10) !important;
+}
+.theme-medical .chart-type-pill:hover {
+  background: rgba(13, 148, 136, 0.08) !important;
+  border-color: rgba(13, 148, 136, 0.18) !important;
+}
+.theme-medical .chart-insight {
+  border-color: rgba(13, 148, 136, 0.10) !important;
+  background: rgba(13, 148, 136, 0.04) !important;
+}
+.theme-medical .chart-insight .el-icon {
+  color: #14b8a6 !important;
+}
+
+/* ------------------------------------------------------------------ */
+/*  18c. 深色模式 (Dark Mode)                                            */
+/* ------------------------------------------------------------------ */
+.theme-dark {
+  --primary: #0f62fe;
+  --primary-light: #4ea7ff;
+  --primary-dark: #0043c0;
+  --primary-subtle: rgba(15, 98, 254, 0.14);
+  --primary-glow: rgba(15, 98, 254, 0.22);
+  --accent: #00b4d8;
+  --accent-soft: rgba(0, 180, 216, 0.10);
+  --tcia-accent: #0f62fe;
+  --tcia-glow: #4ea7ff;
+  --text-primary: #e2e8f0;
+  --text-secondary: #cbd5e1;
+  --text-tertiary: #94a3b8;
+  --surface: rgba(16, 20, 32, 0.92);
+  --surface-hover: rgba(28, 34, 52, 0.96);
+  --glass-border: rgba(255, 255, 255, 0.06);
+  --glass-border-hover: rgba(255, 255, 255, 0.14);
+  --glass-shadow: 0 4px 24px rgba(0, 0, 0, 0.35);
+  --glass-shadow-hover: 0 12px 40px rgba(0, 0, 0, 0.50);
+  --hero-gradient: linear-gradient(135deg, #020408 0%, #050b18 40%, #0a1628 75%, #0f1f3a 100%);
+}
+
+.theme-dark body {
+  background: linear-gradient(160deg, #020408 0%, #050b18 30%, #0a1628 60%, #020408 100%);
+}
+
+.theme-dark body::before {
+  background-image:
+    repeating-linear-gradient(90deg, transparent, transparent calc(50% - 0.5px),
+      rgba(78, 167, 255, 0.02) calc(50% - 0.5px), rgba(78, 167, 255, 0.02) calc(50% + 0.5px),
+      transparent calc(50% + 0.5px), transparent 100%),
+    repeating-linear-gradient(0deg, transparent, transparent calc(50% - 0.5px),
+      rgba(78, 167, 255, 0.02) calc(50% - 0.5px), rgba(78, 167, 255, 0.02) calc(50% + 0.5px),
+      transparent calc(50% + 0.5px), transparent 100%),
+    linear-gradient(rgba(78, 167, 255, 0.015) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(78, 167, 255, 0.015) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 48px 48px, 48px 48px;
+}
+
+.theme-dark body::after {
+  background:
+    radial-gradient(ellipse 600px 600px at 15% 20%, rgba(15, 98, 254, 0.05) 0%, transparent 70%),
+    radial-gradient(ellipse 400px 400px at 50% 50%, rgba(78, 167, 255, 0.03) 0%, transparent 70%);
+}
+
+/* Dark mode: glass cards */
+.theme-dark .glass-card,
+.theme-dark .el-card.glass-card {
+  background: var(--surface) !important;
+  border-color: var(--glass-border) !important;
+  color: var(--text-primary);
+}
+.theme-dark .glass-card:hover,
+.theme-dark .el-card.glass-card:hover {
+  border-color: var(--glass-border-hover) !important;
+}
+
+.theme-dark .sidebar { background: #050812 !important; }
+.theme-dark .topbar {
+  background: rgba(5, 8, 18, 0.85) !important;
+  border-bottom-color: rgba(255, 255, 255, 0.04) !important;
+}
+
+.theme-dark .section-header h2,
+.theme-dark .page-intro h2 { color: #f1f5f9 !important; }
+.theme-dark .section-header p,
+.theme-dark .page-intro p { color: #94a3b8 !important; }
+
+/* Dark mode: card text overrides */
+.theme-dark .fc-header,
+.theme-dark .rc-header,
+.theme-dark .sc-header,
+.theme-dark .preview-label,
+.theme-dark .stat-value,
+.theme-dark .step-label,
+.theme-dark .re-title,
+.theme-dark .task-name,
+.theme-dark .card-value { color: var(--text-primary) !important; }
+.theme-dark .rs-value { color: var(--primary-light) !important; }
+.theme-dark .re-desc,
+.theme-dark .task-time { color: var(--text-tertiary) !important; }
+.theme-dark .stat-label { color: var(--text-tertiary) !important; }
+.theme-dark .report-text {
+  color: var(--text-secondary) !important;
+  background: rgba(15, 20, 35, 0.60) !important;
+}
+
+.theme-dark .sidebar-menu .el-menu-item.is-active {
+  background: linear-gradient(135deg, rgba(15, 98, 254, 0.30), rgba(78, 167, 255, 0.15)) !important;
+}
+
+.theme-dark .status-bar { background: rgba(10, 14, 26, 0.80) !important; }
+
+.theme-dark .chart-type-pill {
+  background: rgba(10, 14, 26, 0.60) !important;
+  border-color: rgba(78, 167, 255, 0.06) !important;
+  color: #64748b !important;
+}
+.theme-dark .chart-type-pill:hover {
+  background: rgba(15, 98, 254, 0.12) !important;
+  color: #cbd5e1 !important;
+}
+.theme-dark .chart-type-pill.active {
+  background: rgba(15, 98, 254, 0.18) !important;
+  border-color: rgba(15, 98, 254, 0.30) !important;
+  color: #818cf8 !important;
+}
+.theme-dark .chart-wrapper,
+.theme-dark .analytics-page .chart-wrapper {
+  background: rgba(8, 12, 24, 0.60) !important;
+  border-color: rgba(78, 167, 255, 0.06) !important;
+}
+.theme-dark .chart-insight { background: rgba(99, 102, 241, 0.06) !important; }
+.theme-dark .drilldown-dialog .el-dialog { background: rgba(5, 8, 18, 0.98) !important; }
+.theme-dark .hu-label,
+.theme-dark .hu-ticks span { color: #334155 !important; }
+.theme-dark .research-entry { background: var(--surface) !important; }
+
+.theme-dark .sk-circle,
+.theme-dark .sk-line {
+  background: linear-gradient(90deg, #1a2035 25%, #252d48 50%, #1a2035 75%) !important;
+  background-size: 200% 100% !important;
+}
+
+.theme-dark .content-area::-webkit-scrollbar-thumb { background: rgba(78, 167, 255, 0.15) !important; }
+.theme-dark .content-area::-webkit-scrollbar-thumb:hover { background: rgba(78, 167, 255, 0.25) !important; }
